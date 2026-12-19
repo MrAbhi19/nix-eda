@@ -35,9 +35,9 @@
   darwin,
   autoconf269,
   automake,
-  version ? "8.3.706",
+  version ? "8.3.715",
   rev ? null,
-  sha256 ? "sha256-fk5W3j8FJccq/eZUz/bC/knEOYRwORS8Z7WuxkPGGwE=",
+  sha256 ? "sha256-UAOKWkCRFman72KifMhD0w+HD3SFw0TMmx7SZFHXQO4=",
 }:
 clangStdenv.mkDerivation {
   pname = "magic-vlsi";
